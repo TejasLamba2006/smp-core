@@ -32,17 +32,26 @@ plugin needs to balance/ban:
 
 ## Core Features (Must Implement)
 
+### Anti-Exploit (Competitor Gap — SMP Core has these)
+
+- [x] Anti-Nether Roof (block building/travel above nether ceiling)
+- [x] Anti-Overworld Roof (block building/travel above world height limit abuse)
+- [x] Anti-Elytra (disable or restrict elytra flight in combat/always)
+- [x] Anti-Totem (disable totem of undying, or limit uses per life)
+- [x] Boat Fly (prevent boat flying exploits)
+- [x] No Slow (prevent bow/crossbow slowdown exploit in combat)
+- [x] Crasher Kick (detect and kick crasher clients)
+
 ### Combat & PvP Balance
 
 - [ ] Mace/Spear Damage Limiter (max-damage cap, e.g. `10/INFINITE`, LMB +1/RMB -1) — distinct from `mace-limiter` (craft-count limiter, already done). Spear now has two attack types (jab, charge) so the limiter needs to cap both, not just base attack damage
 - [ ] Lunge enchantment awareness (spear-exclusive, 3 levels) — decide whether it needs a slot in `enchantment-limiter`/enchant-ban like other enchants
 - [ ] Global PvP Toggle + custom attack damage/speed override ("Combat System: Enabled", set attack dmg/speed when item in main hand)
+- [ ] Anti-Restock in Combat (prevent villager trading during PvP)
 - [x] Enchantment Limiters (Protection + Sharpness max-level enforcement)
 - [x] Combat Item Bans (Mace, Anchors, Crystals, Pearls, Netherite)
 - [x] Ban breach swapping (hotbar swap prevention)
 - [x] Shield Mechanics (mace stun on hit, disable duration, sound fix, tick-delay fix, skip vanilla damage tick)
-- [ ] Anti-restock in combat
-- [ ] Anti-elytra in combat
 
 ### Cooldowns
 
@@ -81,6 +90,27 @@ plugin needs to balance/ban:
 
 ## Secondary Features
 
+### Moderation (Competitor Gap — SMP Core has these)
+
+- [ ] Chat Cooldown (configurable delay between messages per player)
+- [ ] Chat Filter (profanity/custom word filter with configurable replacement)
+- [ ] Auto Respawn (respawn player automatically on death, configurable delay)
+- [ ] Anti-AFK (detect and punish/kick idle players)
+
+### Economy (Competitor Gap — SMP Core has these)
+
+- [ ] Auto Sell (sell items automatically to chest shop or admin shop)
+- [ ] Auto Tool (automatically switch to best tool when mining)
+
+### Item Management (Competitor Gap — SMP Core has these)
+
+- [ ] Item Drop Blacklist (per-material drop restrictions, more granular than ItemLimiter)
+- [ ] Unwanted Book (prevent/bookmark unwanted written books)
+- [ ] Unwanted Sign (prevent placed signs with unwanted content)
+- [ ] Unbreakable Toggle (make specific items unbreakable via config)
+- [ ] Mending Toggle (enable/disable mending enchantment globally)
+- [ ] Glow Color (customize item glow/enchant color)
+
 ### Quality of Life
 
 - [x] One Player Sleep
@@ -116,6 +146,8 @@ plugin needs to balance/ban:
 - [ ] Anti Admin Abuse (`/setwebhook <url>` — Discord alert on admin action)
 - [ ] Anti-Draining (ban draining water buckets mid-fight)
 - [ ] Glowing item marker toggle
+- [ ] Anti-Naked Killing (armor bonus protection for unarmored players)
+- [ ] Anti-AFK Killing (prevent killing idle players)
 
 ---
 

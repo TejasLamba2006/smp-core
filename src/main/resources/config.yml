@@ -626,5 +626,103 @@ features:
     enabled: false
     # Vanilla-like base is around 0.05, Skript-style boosted value is 0.10
     flying-speed: 0.10
+  # ------------------------------------------
+  # No Slow
+  # ------------------------------------------
+  # Removes the vanilla movement slowdown while using items.
+  # Bypass permission: none (applies to everyone when enabled)
+  no-slow:
+    enabled: false
+    # Vanilla slows the player to roughly 20% speed, so ~5.0 restores normal
+    # walking speed. Tune on a live server - armour, effects and per-item
+    # behaviour all shift the real value.
+    speed-multiplier: 5.0
+    # Items that trigger the slowdown removal
+    affected-items:
+      - BOW
+      - CROSSBOW
+      - SHIELD
+      - TRIDENT
+  # ------------------------------------------
+  # Boat Fly
+  # ------------------------------------------
+  # Detects boats held airborne (boat-flying) and removes them.
+  # Bypass permission: smp.bypass.boatfly
+  boat-fly:
+    enabled: false
+    # Consecutive airborne ticks before acting. Too low false-positives on
+    # normal jumps and waterfalls - raise it if legitimate boating trips it.
+    airborne-ticks: 20
+    # teleport = return boat to last grounded location, eject = remove rider
+    action: teleport
+  # ------------------------------------------
+  # Anti Elytra
+  # ------------------------------------------
+  # Prevents elytra gliding.
+  # Bypass permission: smp.bypass.antielytra
+  anti-elytra:
+    enabled: false
+    # always | combat-only | worlds
+    mode: combat-only
+    # Only used when mode is 'worlds'
+    worlds:
+      - world_the_end
+  # ------------------------------------------
+  # Anti Totem
+  # ------------------------------------------
+  # Restricts totem of undying pops.
+  # Bypass permission: smp.bypass.antitotem
+  anti-totem:
+    enabled: false
+    # always | combat-only | limit-per-life
+    mode: combat-only
+    # Only used when mode is 'limit-per-life'
+    max-per-life: 1
+  # ------------------------------------------
+  # Anti Nether Roof
+  # ------------------------------------------
+  # Stops players reaching the nether ceiling (uses the world's logical
+  # height, normally Y=128).
+  # Bypass permission: smp.bypass.netherroof
+  anti-nether-roof:
+    enabled: false
+    # teleport = move to safe ground below, damage = hurt the player
+    action: teleport
+    # Also cancel block placement above the roof
+    block-placement: true
+  # ------------------------------------------
+  # Anti Overworld Roof
+  # ------------------------------------------
+  # Overworld has no vanilla ceiling exploit, so this enforces a configurable
+  # build/travel height limit instead.
+  # Bypass permission: smp.bypass.overworldroof
+  anti-overworld-roof:
+    enabled: false
+    # Height at or above which the feature acts
+    max-y: 256
+    # teleport = move to safe ground below, damage = hurt the player
+    action: teleport
+    # Also cancel block placement above the limit
+    block-placement: true
+  # ------------------------------------------
+  # Crasher Kick
+  # ------------------------------------------
+  # Blocks oversized payloads used by client/server crashers. Covers the
+  # API-visible vectors only (books, creative items, signs); packet-level
+  # crashers require ProtocolLib.
+  # Bypass permission: smp.bypass.crasherkick
+  crasher-kick:
+    enabled: false
+    # Maximum allowed payload size before the player is flagged
+    max-payload-bytes: 32000
+    # true = kick the player, false = cancel the action and warn them
+    kick: true
+# ============================================
+# Combat Tagging
+# ============================================
+# Shared by the 'combat-only' modes of Anti Elytra and Anti Totem.
+combat:
+  # How long a player stays combat tagged after dealing or taking player damage
+  tag-duration-seconds: 15
 # ============================================
 

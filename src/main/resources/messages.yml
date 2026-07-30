@@ -393,14 +393,40 @@ feature-menus:
   anchor-restriction:
     name: "<red><bold>Anchor Restriction"
     description: "<gray>Blocks respawn anchor usage where restricted."
+  anti-elytra:
+    name: "<white><bold>Anti Elytra"
+    description: "<gray>Blocks elytra gliding under configured conditions."
+    mode: "<gray>Mode: <yellow><mode>"
+  anti-nether-roof:
+    name: "<dark_red><bold>Anti Nether Roof"
+    description: "<gray>Keeps players off the nether roof."
+    action: "<gray>Action: <yellow><action>"
+  anti-overworld-roof:
+    name: "<green><bold>Anti Overworld Roof"
+    description: "<gray>Keeps players below a build height limit."
+    max-y: "<gray>Max Height: <yellow><max_y>"
+    action: "<gray>Action: <yellow><action>"
+  anti-totem:
+    name: "<gold><bold>Anti Totem"
+    description: "<gray>Limits totem of undying resurrections."
+    mode: "<gray>Mode: <yellow><mode>"
   bed-bombing-ban:
     name: "<red><bold>Bed Bombing Ban"
     description: "<gray>Prevents bed explosions in dangerous dimensions."
+  boat-fly:
+    name: "<yellow><bold>Boat Fly"
+    description: "<gray>Stops players from flying with boats."
+    action: "<gray>Action: <yellow><action>"
+    ticks: "<gray>Airborne Ticks: <yellow><ticks>"
   breach-swap:
     name: "<gold><bold>Breach Swap"
     description: "<gray>Controls breach enchantment swap behavior."
     lore-1: "<gray>Uses config-defined denied message"
     lore-2: "<gray>when swapping is blocked."
+  crasher-kick:
+    name: "<dark_red><bold>Crasher Kick"
+    description: "<gray>Blocks oversized payloads used to crash clients."
+    max-payload: "<gray>Max Payload: <yellow><bytes> <gray>bytes"
   crystal-pvp-ban:
     name: "<red><bold>Crystal PvP Ban"
     description: "<gray>Disables end crystal PvP placement and usage."
@@ -468,6 +494,11 @@ feature-menus:
   netherite-disabler:
     name: "<dark_purple><bold>Netherite Disabler"
     description: "<gray>Toggle individual netherite item availability."
+  no-slow:
+    name: "<aqua><bold>No Slow"
+    description: "<gray>Removes item-use movement slowdown."
+    multiplier: "<gray>Speed Multiplier: <yellow><multiplier>"
+    items: "<gray>Affected Items: <yellow><count>"
   one-player-sleep:
     name: "<red><bold>One Player Sleep"
     description: "<gray>Skip night when a single player sleeps."
@@ -1099,8 +1130,27 @@ ritual:
   help-3: "<yellow>/ritual cancel <gray>- Cancel active ritual"
 
 # Restriction listeners
+anti-elytra:
+  blocked: "<red>[Vanilla Core] <gray>Elytra flight is disabled here."
+
+anti-nether-roof:
+  blocked: "<red>[Vanilla Core] <gray>The nether roof is off limits."
+
+anti-overworld-roof:
+  blocked: "<red>[Vanilla Core] <gray>You are above the build height limit."
+
+anti-totem:
+  blocked: "<red>[Vanilla Core] <gray>Totems of undying are restricted here."
+
 bed-bombing-ban:
   blocked: "<red>[Vanilla Core] <gray>Bed bombing is disabled."
+
+boat-fly:
+  blocked: "<red>[Vanilla Core] <gray>Boat flying is disabled."
+
+crasher-kick:
+  blocked: "<red>[Vanilla Core] <gray>That payload is too large."
+  kicked: "<red>[Vanilla Core] <gray>Oversized payload detected."
 
 crystal-pvp-ban:
   blocked: "<red>[Vanilla Core] <gray>Crystal PvP is disabled."

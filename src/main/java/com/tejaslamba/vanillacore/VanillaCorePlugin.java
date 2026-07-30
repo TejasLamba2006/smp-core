@@ -89,6 +89,8 @@ public class VanillaCorePlugin extends JavaPlugin {
         getServer().getPluginManager().registerEvents(new TeleportGuiListener(this), this);
         getServer().getPluginManager().registerEvents(new KitJoinListener(this), this);
         getServer().getPluginManager().registerEvents(new UtilityListener(this), this);
+        getServer().getPluginManager().registerEvents(
+                new com.tejaslamba.vanillacore.listener.CombatTagListener(this), this);
         getServer().getScheduler().runTaskTimer(this, teleportManager::cleanupExpiredRequests, 40L, 40L);
 
         cdnManager = new CDNManager(this);

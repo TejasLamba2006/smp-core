@@ -183,6 +183,12 @@ permissions:
       smp.invsee: true
       smp.clearinv: true
       smp.clearinv.others: true
+      smp.bypass.boatfly: true
+      smp.bypass.antielytra: true
+      smp.bypass.antitotem: true
+      smp.bypass.netherroof: true
+      smp.bypass.overworldroof: true
+      smp.bypass.crasherkick: true
   smp.admin:
     description: Full access to all Vanilla Core features and GUI
     default: op
@@ -249,6 +255,12 @@ permissions:
       smp.invsee: true
       smp.clearinv: true
       smp.clearinv.others: true
+      smp.bypass.boatfly: true
+      smp.bypass.antielytra: true
+      smp.bypass.antitotem: true
+      smp.bypass.netherroof: true
+      smp.bypass.overworldroof: true
+      smp.bypass.crasherkick: true
   smp.reload:
     description: Reload plugin configuration
     default: op
@@ -299,6 +311,24 @@ permissions:
     default: op
   smp.itemlimiter.bypass:
     description: Bypass Item Limiter restrictions
+    default: op
+  smp.bypass.boatfly:
+    description: Bypass Boat Fly detection
+    default: op
+  smp.bypass.antielytra:
+    description: Bypass Anti Elytra restrictions
+    default: op
+  smp.bypass.antitotem:
+    description: Bypass Anti Totem restrictions
+    default: op
+  smp.bypass.netherroof:
+    description: Bypass Anti Nether Roof restrictions
+    default: op
+  smp.bypass.overworldroof:
+    description: Bypass Anti Overworld Roof restrictions
+    default: op
+  smp.bypass.crasherkick:
+    description: Bypass Crasher Kick payload limits
     default: op
   smp.netherite.craft.*:
     description: Bypass netherite crafting restrictions

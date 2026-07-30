@@ -167,6 +167,12 @@ These permissions control access to the main plugin functions:
 | `smp.itemlimiter.bypass` | Bypass Item Limiter restrictions | OP |
 | `smp.enderchestlimiter.bypass` | Bypass Ender Chest Item Limiter restrictions | OP |
 | `smp.netherite.craft.*` | Bypass netherite crafting restrictions | false |
+| `smp.bypass.boatfly` | Bypass Boat Fly detection | OP |
+| `smp.bypass.antielytra` | Bypass Anti Elytra restrictions | OP |
+| `smp.bypass.antitotem` | Bypass Anti Totem restrictions | OP |
+| `smp.bypass.netherroof` | Bypass Anti Nether Roof restrictions | OP |
+| `smp.bypass.overworldroof` | Bypass Anti Overworld Roof restrictions | OP |
+| `smp.bypass.crasherkick` | Bypass Crasher Kick payload limits | OP |
 
 ## Wildcard Permissions
 

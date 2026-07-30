@@ -29,6 +29,7 @@ const sidebars = {
                         'features/potion-bans',
                         'features/netherite-disabler',
                         'features/shield-mechanics',
+                        'features/anti-exploit',
                     ],
                 },
                 {

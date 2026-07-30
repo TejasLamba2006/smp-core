@@ -5,6 +5,19 @@ All notable changes to Vanilla Core will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- Added **No Slow** (`features.no-slow`): removes the vanilla movement slowdown while an item is being used, by applying a temporary `MOVEMENT_SPEED` attribute modifier. Configurable `speed-multiplier` and `affected-items` list (defaults: bow, crossbow, shield, trident). Modifier is stripped on stop-using, held-slot change, quit, and feature disable.
+- Added **Boat Fly** (`features.boat-fly`): detects sustained airborne boat movement and either ejects the rider or teleports the boat back to its last grounded location. Configurable `airborne-ticks` threshold and `action`; bypass with `smp.bypass.boatfly`.
+- Added **Anti Elytra** (`features.anti-elytra`): blocks elytra gliding in `always`, `worlds`, or `combat-only` mode. Bypass with `smp.bypass.antielytra`.
+- Added **Anti Totem** (`features.anti-totem`): blocks totem of undying resurrections in `always` or `combat-only` mode, or caps them at `max-per-life` with `limit-per-life`. Bypass with `smp.bypass.antitotem`.
+- Added **Anti Nether Roof** (`features.anti-nether-roof`): removes or damages players above the nether ceiling and optionally blocks block placement there. Bypass with `smp.bypass.netherroof`.
+- Added **Anti Overworld Roof** (`features.anti-overworld-roof`): same handling for the overworld above a configurable `max-y`. Bypass with `smp.bypass.overworldroof`.
+- Added **Crasher Kick** (`features.crasher-kick`): cancels oversized book, creative-item, and sign payloads used to crash clients, kicking or warning the sender. Configurable `max-payload-bytes` and `kick`; bypass with `smp.bypass.crasherkick`.
+- Added a shared `combat` config section with `tag-duration-seconds`, backing the `combat-only` modes of Anti Elytra and Anti Totem via a new `CombatTagListener` that reuses `CooldownManager` as the tag store.
+
 ## [1.5.1] - 2026-07-05
 
 ### Added
